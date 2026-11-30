@@ -3,7 +3,7 @@
 OLSS is a command-line tool that splits audio into stems using the stem-splitter models of Logic
 Pro. It does the same processing as Logic, so the stems are almost the same as a Logic export.
 
-OLSS does not include any models; it loads them from your Logic Pro installation.
+OLSS does **not** include any models; it loads them from your Logic Pro installation.
 
 ## Requirements
 
@@ -32,7 +32,7 @@ Run `olss --help` for all options.
 
 ## FAQ
 
-**Is it AI slop?** Yes.
-**Is the code good?** No.
-**Does it work?** Yes.
-**Are you proud of this?** No.
+- **Is it AI slop?** Yes.
+- **Is the code good?** No.
+- **Does it work?** Yes.
+- **Are you proud of this?** No.
